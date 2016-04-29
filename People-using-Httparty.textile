@@ -1,1 +1,4 @@
-"INRTracker":http://inrtracker.com - The definitive personal health management tool designed for Warfarin patients. 
+Is your company using HTTParty? Let us know!
+
+ * "INRTracker":http://inrtracker.com - The definitive personal health management tool designed for Warfarin patients. 
+ * "JobScore":https://www.jobscore.com
